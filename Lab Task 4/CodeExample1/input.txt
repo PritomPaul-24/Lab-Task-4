@@ -1,0 +1,7 @@
+int a;
+char a;
+float c = 12;
+if(b > 3)
+{
+      a = a + c;
+}
